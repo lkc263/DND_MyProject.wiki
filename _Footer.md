@@ -75,34 +75,7 @@
 
 ## * github을 사용하기 위해 github만 사용할 수 있는 디렉터리를 생성해야한다.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-3. github에서 
+#### 3. github에서 
 ∙ Create a new repository
 - Repository name : 저장소 이름
 ∙ <> Code를 볼 때 (소스 올리는 곳)
@@ -115,14 +88,14 @@
 ∙ issues
 - 게시판, 문제점, 의사소통 등 의논하는 곳
 - issues에서 문서 작업할 때
-1) Assignees : 담당자 호출
-2) Labels
+## 1) Assignees : 담당자 호출
+## 2) Labels
 - bug : 버그와 관련된 issues다.
 - duplicate : 이전에 제출된 issues가 있으므로 close해도 괜찮을 것 같다.
 - enhancement : 기능 개선할 때 사용한다.
 - invalid : 작성되어있는 issues가 현재 유효하지 않다.
 - question : 질문이 있을 때 사용한다.
-3) Close issue : issue를 해결했을 때 사용
+## 3) Close issue : issue를 해결했을 때 사용
 ∙ Pull requests
 - 복제한 후, 해당 소스를 변경하였을 때 괜찮다면 해당 주인에게 요청한다.
 ∙ Wiki
@@ -142,3 +115,20 @@ ex) 만들고 있는 소프트웨어에 대한 설명서, 프로젝트 참여하
 ∙ 팀원 초대하기
 - Settings -> Manage access -> Invite a collaborator
 - email, github id 입력으로 팀원 초대
+
+
+# 2주차 때 해야할 내용
+## 프론트엔드 (내가 포함된 곳)
+- 화면설계 필요한 PAGE 최대한 정한 후, 각자 할 부분 정하기
+- 디자이너 작성한 내용을 통해서 어떻게 구현하면 좋을지 생각하기
+- 어떤 페이지를 작성할지 정하기
+- 화면 구성하기, 화면 나누기
+* 3주차 부터 개발 시작! *
+
+## 백엔드
+- 스프링 + mysql 공부, 비즈니스 로직, DB 세팅
+* 3주차부터 개발 시작 후 중간 발표 후 미흡한 부분이나 미완성한 부분 완성하고 버그 fix
+
+## 디자이너
+- 2주차에 사용자 리서치, 필드 리서치를 하고 화면설계도 한 후에 주차별 과제를 따라간다.
+
