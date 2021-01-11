@@ -1,5 +1,5 @@
 # GitHub
-#### 1.　POSIX CLI
+## 1.　POSIX CLI
 (portable operating system interface)
 ## 1) 소개
 ∙ 다른 언어를 사용할 때 필요하다.
@@ -32,7 +32,7 @@
 - command line에서 사용되는 프로그램
 
 
-#### 2. githup 실행하기
+## 2. githup 실행하기
 - git init
 - git remote add origin (repository address : githup 주소)
 ∙ push 전엔 pull이 있다.
@@ -75,7 +75,7 @@
 
 ## * github을 사용하기 위해 github만 사용할 수 있는 디렉터리를 생성해야한다.
 
-#### 3. github에서 
+## 3. github에서 
 ∙ Create a new repository
 - Repository name : 저장소 이름
 ∙ <> Code를 볼 때 (소스 올리는 곳)
